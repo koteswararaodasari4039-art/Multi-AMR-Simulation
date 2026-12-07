@@ -1,0 +1,4 @@
+AMR,Status,Distance (pixels),Completion Time (seconds),CBS Replans
+AMR 1,Completed,1234.31,88.41,4
+AMR 2,Completed,1599.12,70.34,4
+AMR 3,Completed,1245.61,38.26,2

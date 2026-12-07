@@ -1,0 +1,6 @@
+Experiment,Forklift Speed,Completion Rate (%),Completed AMRs,Collision Events,CBS Recoveries,Fleet Distance (pixels),Average Completion Time (seconds),Simulation Time (seconds)
+20261207_143753,85,100.0,3/3,2,4,4079.04,65.67,91.76
+20261207_144035,65,100.0,3/3,2,4,4158.4,69.2,97.23
+20261207_144248,110,100.0,3/3,2,3,3900.64,63.26,87.61
+20261207_145400,130,100.0,3/3,2,4,3873.51,62.31,95.93
+20261207_145720,150,100.0,3/3,2,4,3682.82,62.5,96.53
