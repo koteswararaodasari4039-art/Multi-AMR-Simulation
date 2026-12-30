@@ -156,3 +156,7 @@ Experimental results are exported as CSV files for analysis.
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
+## Open Source Practice
+
+Learning Git and GitHub workflows
+for Google Summer of Code 2027.
